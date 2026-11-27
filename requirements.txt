@@ -1,0 +1,10 @@
+fastapi[standard]
+sqlalchemy>=2.0
+psycopg[binary]
+python-dotenv
+pydantic[email]
+python-multipart
+pwdlib[argon2]
+python-jose[cryptography]
+pytest
+httpx
